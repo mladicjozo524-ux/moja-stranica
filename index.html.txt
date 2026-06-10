@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moj CV Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jozo Mladić</h1>
+        <p>Student građevinarstva</p>
+    </header>
+
+    <section>
+        <h2>O meni</h2>
+        <p>
+            Student građevinarstva zainteresiran za projektiranje,
+            AutoCAD, BIM tehnologije i primjenu umjetne inteligencije
+            u građevinskoj industriji.
+        </p>
+    </section>
+
+    <section>
+        <h2>Moje vještine</h2>
+
+        <table>
+            <tr>
+                <th>Vještina</th>
+                <th>Razina</th>
+            </tr>
+
+            <tr>
+                <td>AutoCAD</td>
+                <td>Napredno</td>
+            </tr>
+
+            <tr>
+                <td>MS Office</td>
+                <td>Napredno</td>
+            </tr>
+
+            <tr>
+                <td>HTML/CSS</td>
+                <td>Osnovno</td>
+            </tr>
+
+            <tr>
+                <td>Tehničko crtanje</td>
+                <td>Napredno</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Kontakt</h2>
+
+        <form>
+            <label>Jozo Mladić:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Poruka:</label>
+            <textarea rows="5" required></textarea>
+
+            <button type="submit">Pošalji</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Jozo Mladić</p>
+    </footer>
+
+</body>
+</html>
+        
